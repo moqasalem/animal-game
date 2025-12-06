@@ -1,0 +1,13 @@
+# Unity generated folders
+Library/
+Temp/
+.vs/
+.vscode/
+Obj/
+Build/
+Logs/
+MemoryCaptures/
+
+# Package cache
+Library/PackageCache/
+Library/ArtifactDB/
